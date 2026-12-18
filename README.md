@@ -1,2 +1,0 @@
-# Zayalan-welcomer-bot1
-
